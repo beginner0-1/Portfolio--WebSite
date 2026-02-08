@@ -1,0 +1,306 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f0f1a;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #141427;
+}
+
+.left {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: hotpink;
+}
+
+.right ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.right ul li {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.right ul li:hover {
+    color: hotpink;
+}
+
+/* First Section */
+.first {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 10%;
+    min-height: 90vh;
+}
+
+/* LEFT TEXT */
+.leftsection {
+    flex: 1;
+    font-size: 2.5rem;
+    line-height: 1.3;
+}
+.hotpink {
+    font-weight: 700;
+    animation: colorChange 3s infinite alternate;
+}
+
+@keyframes colorChange {
+    0% { color: hotpink; }
+    50% { color: violet; }
+    100% { color: cyan; }
+}
+#element{
+    color: hotpink;
+    font-weight: 600;
+}
+
+
+
+
+/* RIGHT IMAGE */
+.rightsection {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.rightsection img {
+    width: 350px;
+    height: 280px;
+    
+    box-shadow: 0 0 50px hotpink;
+}
+
+
+
+
+/* HR */
+hr {
+    border: rgb(231, 67, 67);
+    height: 1px;
+    background-color: #333;
+    margin: 30px 4%;
+    margin-bottom: 2px;
+    background: white;
+    
+}
+
+/* Second Section */
+.secondsection {
+    padding: 60px 8%;
+    
+}
+
+.secondsection h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: hotpink;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .first {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rightsection {
+        margin-top: 30px;
+        
+    }
+}
+h1{
+    margin-left: 15px;
+}
+.secondsection  .line {
+    
+    background: white;
+    width: 100%;
+    height: 1px;
+    margin: 40px 0 ;
+    
+
+}
+/* ===== Skills Section ===== */
+
+.secondsection {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #141427;
+}
+
+.secondsection .text-gray {
+    color: gray;
+    font-size: 0.9rem;
+}
+
+.secondsection h1 {
+    font-size: 2rem;
+    margin: 10px 0 40px;
+    color: rgb(237, 46, 46);
+}
+.secondsection:hover {
+    color: hotpink
+}
+.secondsection h1:hover{
+    color: rgb(236, 7, 121);
+}
+/* Skill container */
+.box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual skill */
+.skill {
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-right: 5px;
+    
+}
+
+/* Hover effect */
+.skill:hover {
+    background-color: hotpink;
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 5px 20px rgba(255, 105, 180, 0.4);
+}
+.about {
+    padding: 100px 10%;
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+    position: relative;
+}
+
+/* Section Title Styling */
+.about h1 {
+    font-size: 2.5rem;
+    margin: 15px 0 30px;
+    background: linear-gradient(90deg, hotpink, violet);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-text {
+    max-width: 800px;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #e5e7eb;
+}
+
+/* Glass Card Effect */
+.about-text p {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.4s ease;
+}
+
+/* Hover Glow Effect */
+.about-text p:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(255, 105, 180, 0.3);
+    border-left: 4px solid hotpink;
+}
+
+
+
+.projects {
+    padding: 80px 10%;
+    background-color: #0f0f1a;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.project-card {
+    background: rgba(31, 31, 53, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    width: 320px;
+    border-radius: 15px;
+    border-left: 5px solid hotpink;
+    transition: all 0.4s ease;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    color: white;
+}
+
+.project-card p {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 12px;
+}
+
+.project-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+}
+.buttons a {
+    text-decoration: none;
+    background: linear-gradient(45deg, hotpink, violet);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    transition: 0.3s ease;
+}
+
+.buttons a:hover {
+    background: white;
+    color: hotpink;
+}
+
+
+
+
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+}
+.project {
+    h1{
+        color: hotpink;
+    }
+}
